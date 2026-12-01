@@ -1,0 +1,14 @@
+arquivo,campo,status_esperado,codigo_esperado,descricao
+pdf_corrompido.pdf,curriculo,422,ARQUIVO_CORROMPIDO,PDF com cabeçalho válido e conteúdo danificado
+pdf_escaneado.pdf,curriculo,422,CURRICULO_ILEGIVEL,PDF só com imagem (currículo digitalizado) e nenhum texto selecionável
+pdf_protegido_senha.pdf,curriculo,422,ARQUIVO_CORROMPIDO,PDF com senha de abertura
+pdf_palavra_por_bloco.pdf,curriculo,200,OK,"Cada palavra num bloco de texto separado (como o Google Docs); deve sair em linhas inteiras, não uma palavra por linha"
+docx_corrompido.docx,curriculo,422,ARQUIVO_CORROMPIDO,DOCX com assinatura ZIP e conteúdo danificado
+docx_vazio.docx,curriculo,422,CURRICULO_ILEGIVEL,DOCX válido sem texto
+imagem_renomeada.pdf,curriculo,415,FORMATO_NAO_SUPORTADO,Imagem PNG com extensão .pdf
+curriculo_word_antigo.doc,curriculo,415,FORMATO_NAO_SUPORTADO,Formato .doc (Word 97-2003) não suportado
+curriculo_texto.txt,curriculo,415,FORMATO_NAO_SUPORTADO,Arquivo de texto puro
+(gerado em memória),curriculo,413,ARQUIVO_MUITO_GRANDE,Currículo acima de 5 MB (criado pelos testes da Fase 4)
+vaga_curta.txt,descricao_vaga,422,DESCRICAO_INVALIDA,Descrição com menos de 100 caracteres
+vaga_longa.txt,descricao_vaga,422,DESCRICAO_INVALIDA,Descrição com mais de 6.000 caracteres
+(vazio),descricao_vaga,422,DESCRICAO_INVALIDA,Descrição em branco

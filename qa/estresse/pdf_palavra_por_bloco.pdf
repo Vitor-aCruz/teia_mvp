@@ -1,0 +1,90 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3262 >>
+stream
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 50.0 780.0 Td (Marina) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 93.2 780.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 100.4 780.0 Td (Souza) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 50.0 760.0 Td (Estudante) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 114.8 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 122.0 760.0 Td (de) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 136.4 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 143.6 760.0 Td (Sistemas) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 201.2 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 208.4 760.0 Td (de) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 222.8 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 230.0 760.0 Td (Informação) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 302.0 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 309.2 760.0 Td (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 316.4 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 323.6 760.0 Td (6º) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 338.0 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 345.2 760.0 Td (período) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 395.6 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 402.8 760.0 Td (-) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 410.0 760.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 417.2 760.0 Td (UNDB) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 50.0 740.0 Td (Habilidades:) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 136.4 740.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 143.6 740.0 Td (Python,) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 194.0 740.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 201.2 740.0 Td (SQL,) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 230.0 740.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 237.2 740.0 Td (Flask,) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 280.4 740.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 287.6 740.0 Td (Git) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 309.2 740.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 316.4 740.0 Td (e) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 323.6 740.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 330.8 740.0 Td (GitHub) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 50.0 720.0 Td (Projetos:) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 114.8 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 122.0 720.0 Td (sistema) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 172.4 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 179.6 720.0 Td (de) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 194.0 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 201.2 720.0 Td (biblioteca) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 273.2 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 280.4 720.0 Td (em) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 294.8 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 302.0 720.0 Td (Python) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 345.2 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 352.4 720.0 Td (com) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 374.0 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 381.2 720.0 Td (Flask) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 417.2 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 424.4 720.0 Td (e) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 431.6 720.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 438.8 720.0 Td (SQLite) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 50.0 700.0 Td (Idiomas:) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 107.6 700.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 114.8 700.0 Td (inglês) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 158.0 700.0 Td ( ) Tj ET
+BT /F1 12 Tf 1 0 0 1 0 0 Tm 165.2 700.0 Td (intermediário) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000003555 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+3652
+%%EOF

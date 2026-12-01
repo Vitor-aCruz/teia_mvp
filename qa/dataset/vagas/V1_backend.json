@@ -1,0 +1,16 @@
+{
+  "id": "V1",
+  "area": "Backend",
+  "titulo": "Estagiário(a) Python (Back-end)",
+  "empresa": "BLB Ventures",
+  "objetivo": "A BLB Ventures é uma venture builder, braço de inovação do grupo BLB Brasil, que investe em startups com capital e apoio humano. O(a) estagiário(a) vai atuar no back-end de aplicações web e mobile de diferentes startups do portfólio.\nAtividades:\n- Desenvolver funcionalidades e testes no back-end de aplicações web e mobile;\n- Desenvolver e manter integrações com sistemas de terceiros;\n- Buscar melhorias contínuas no sistema, atualizar tecnologias e manter a documentação;\n- Adotar boas práticas de mercado;\n- Atuar em diferentes startups, com desafios variados.",
+  "requisitos": "- Python.",
+  "diferenciais": "- Django ou framework similar (Flask, FastAPI);\n- PostgreSQL ou outro banco de dados relacional (MySQL);\n- GraphQL;\n- Linux;\n- Docker;\n- Git.",
+  "metadados": {
+    "local": "Ribeirão Preto/SP (presencial)",
+    "fonte_url": "https://programathor.com.br/jobs/13754-estagiario-a-python",
+    "acessado_em": "2026-10-30",
+    "situacao_na_coleta": "Sem data de publicação; página sem aviso de encerramento",
+    "observacao": "Texto reestruturado a partir da fonte, preservando atividades, requisitos e diferenciais."
+  }
+}

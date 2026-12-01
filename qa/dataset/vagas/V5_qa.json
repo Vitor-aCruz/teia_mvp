@@ -1,0 +1,16 @@
+{
+  "id": "V5",
+  "area": "QA/Testes",
+  "titulo": "Estagiário(a) de QA (Qualidade de Software)",
+  "empresa": "Nexti",
+  "objetivo": "A Nexti é uma HRtech que busca tornar as relações trabalhistas mais simples, eficientes e justas. O(a) estagiário(a) vai apoiar as squads de tecnologia na execução de testes, na identificação de falhas e na melhoria contínua da qualidade dos produtos e dos processos de QA, com orientação do time.\nAtividades:\n- Apoiar a execução de testes manuais e automatizados;\n- Identificar, registrar e acompanhar bugs;\n- Colaborar no entendimento de requisitos e cenários de teste;\n- Apoiar a melhoria contínua de processos e práticas de qualidade;\n- Atuar com desenvolvedores e produto em squads ágeis.",
+  "requisitos": "- Cursando graduação ou técnico em Sistemas de Informação, Ciência da Computação ou Engenharia da Computação, com pelo menos 1 ano de curso pela frente;\n- Conhecimento básico de HTML e de banco de dados SQL;\n- Interesse e prática com ferramentas de teste;\n- Curiosidade e iniciativa para aprender por conta própria;\n- Organização para manter as tarefas atualizadas nas ferramentas do time.",
+  "diferenciais": "- Experiência com Jira, Postman, Selenium, Gherkin, Java ou Appium;\n- Noções de metodologias ágeis (Scrum, Kanban).",
+  "metadados": {
+    "local": "Remoto",
+    "fonte_url": "https://app.talentbrand.com.br/jobs/nexti-estagiario-de-qa-qualidade-de-software-0730",
+    "acessado_em": "2026-10-30",
+    "situacao_na_coleta": "Encerrada em 31/07/2026",
+    "observacao": "Texto reestruturado a partir da fonte, preservando atividades, requisitos e diferenciais."
+  }
+}

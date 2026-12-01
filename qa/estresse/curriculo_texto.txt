@@ -1,0 +1,5 @@
+Marina Souza
+Estudante de Sistemas de Informação - 6º período - UNDB
+Habilidades: Python, SQL, Flask, Git e GitHub
+Projetos: sistema de biblioteca em Python com Flask e SQLite
+Idiomas: inglês intermediário

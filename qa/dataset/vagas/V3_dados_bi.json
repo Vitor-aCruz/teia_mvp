@@ -1,0 +1,16 @@
+{
+  "id": "V3",
+  "area": "Dados/BI",
+  "titulo": "Estágio em Suporte e Desenvolvimento de BI",
+  "empresa": "SL91 - Conceito em Vendas",
+  "objetivo": "Apoiar a área de Business Intelligence na manutenção de dashboards e relatórios e na qualidade dos dados da empresa.\nAtividades:\n- Apoiar a manutenção de dashboards e relatórios em Power BI;\n- Auxiliar em processos de ETL com SQL, Python, Power Query ou Alteryx;\n- Monitorar a qualidade dos dados e sinalizar inconsistências;\n- Dar suporte aos usuários no uso dos dashboards;\n- Contribuir com consultas SQL e scripts de automação de relatórios;\n- Documentar processos e elaborar manuais de uso;\n- Atuar com os times de desenvolvimento, negócio e análise em iniciativas de governança de dados.",
+  "requisitos": "- Cursando graduação em Ciência da Computação, Engenharia, Sistemas de Informação, Estatística, Administração ou áreas afins;\n- Conhecimentos básicos de SQL e manipulação de dados;\n- Familiaridade com ferramentas de BI;\n- Noções de lógica de programação e análise de dados;\n- Pensamento analítico e capacidade de resolver problemas;\n- Interesse em aprendizado contínuo e boa comunicação.",
+  "diferenciais": "- Experiência acadêmica ou pessoal com Python para análise de dados;\n- Excel avançado;\n- Experiência com Power BI.",
+  "metadados": {
+    "local": "Salvador/BA (anúncio contraditório: título diz remoto, corpo diz presencial)",
+    "fonte_url": "https://sl91.vagas.solides.com.br/vaga/566965",
+    "acessado_em": "2026-10-30",
+    "situacao_na_coleta": "Sem data de publicação; página com botão de candidatura ativo",
+    "observacao": "Texto reestruturado a partir da fonte. O anúncio cita 'Ensino Médio' como escolaridade e, ao mesmo tempo, exige graduação em andamento; foi mantida a exigência de graduação."
+  }
+}
